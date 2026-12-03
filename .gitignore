@@ -1,0 +1,6 @@
+# Nothing generated normally lands in a user config directory, so this list is
+# deliberately short: just editor and OS noise.
+*.swp
+*.swo
+*.log
+.DS_Store
